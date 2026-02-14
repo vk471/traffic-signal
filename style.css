@@ -1,0 +1,74 @@
+body {
+    background-color: rgb(0, 255, 162);
+   
+   }
+   .main {
+  width: 80px;
+  height: 200px;
+  background-color: black;
+  padding: 15px;
+  border: 2px solid rgb(16, 15, 15);
+  border-radius: 30%;
+  align-items: center;
+  justify-content: center;
+  margin: 50px 100px 0px 200px ;
+}
+
+.light {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: gray;
+  margin: 10px auto;
+  align-items: center;
+}
+.red {
+  animation: redLight 10s infinite;
+  margin: 4px;
+}
+
+.yellow {
+  animation: yellowLight 10s infinite;
+  margin: 4px;
+}
+
+.green {
+  animation: greenLight 10s infinite;
+  margin: 4px;
+}
+
+
+
+
+@keyframes redLight {
+  0% { background: red; }
+  30% { background: red; }
+  31% { background: gray; }
+  100% { background: gray; }
+}
+
+@keyframes yellowLight {
+  0% { background: gray; }
+  30% { background: gray; }
+  31% { background: yellow; }
+  60% { background: yellow; }
+  61% { background: gray; }
+  100% { background: gray; }
+}
+
+@keyframes greenLight {
+  0% { background: gray; }
+  60% { background: gray; }
+  61% { background: green; }
+  100% { background: green; }
+}
+.footer{
+    background-color: black;
+    border: 1px solid rgb(21, 17, 17);
+    width: 20px;
+    height: 150px;
+    align-items: center;
+    justify-content: center;
+    margin-left: 40px;
+    margin: 0px 100px 0px 243px ;
+}
